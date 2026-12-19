@@ -50,6 +50,8 @@ hypothesis.
 
 ## Public write-ups
 
+- [Accepted: a replayed signature could roll a fragment back](findings/2026-12-vaultkeepr-fragment-replay.md)
+  (public issue: VaultKeepR/vaultkeepr-public#117, maintainer confirmed the report and described the fix)
 - [Repository and deployment disagree: FiRM BorrowController](findings/2026-12-firm-borrowcontroller-drift.md)
   (public issue: InverseFinance/FiRM#159)
 - [Docs overstate borrowing capacity: FiRM PPO example](findings/2026-12-firm-ppo-docs.md)
