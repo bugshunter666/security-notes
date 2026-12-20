@@ -56,6 +56,8 @@ hypothesis.
   (public issue: InverseFinance/FiRM#159)
 - [Docs overstate borrowing capacity: FiRM PPO example](findings/2026-12-firm-ppo-docs.md)
   (public issue: InverseFinance/FiRM#160)
+- [Two reputation-record issues in ARLVerifiedEvaluator, and the team's ruling](findings/2026-12-arl-evaluator-reputation.md)
+  (one ruled intended behaviour, one accepted for the next evaluator revision)
 - [Negative result: Fraxlend pair sweep](negative-results/2026-12-fraxlend.md)
 
 Everything else stays private until the project has fixed it or published it.
